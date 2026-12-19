@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="600" height="800" fill="#e8f0fc"/>
+  <text x="50" y="110" font-size="38" font-weight="700" fill="#17212e">Presses needed</text>
+  <text x="50" y="158" font-size="38" font-weight="700" fill="#17212e">to cap 1,000 bottles</text>
+  <text x="50" y="280" font-size="25" fill="#566273">By hand, one cap per press</text>
+  <rect x="50" y="300" width="380" height="90" rx="10" fill="#566273"/>
+  <text x="450" y="358" font-size="36" font-weight="700" fill="#17212e">1,000</text>
+  <text x="50" y="490" font-size="25" fill="#566273">With the tool, six caps per stroke</text>
+  <rect x="50" y="510" width="64" height="90" rx="10" fill="#1d5fbf"/>
+  <text x="134" y="568" font-size="36" font-weight="700" fill="#17212e">about 167</text>
+  <text x="50" y="710" font-size="23" fill="#566273">Calculated: 1,000 ÷ 6 ≈ 167</text>
+</svg>

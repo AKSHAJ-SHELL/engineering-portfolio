@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Avatar with the initials AS">
-  <rect width="400" height="400" fill="#1d5fbf"/>
-  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="2">
-    <path d="M0 80H400M0 160H400M0 240H400M0 320H400M80 0V400M160 0V400M240 0V400M320 0V400"/>
-  </g>
-  <text x="200" y="252" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#ffffff">AS</text>
-</svg>

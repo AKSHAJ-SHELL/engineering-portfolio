@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#e8f0fc"/>
+  <!-- small driving gear -->
+  <circle cx="250" cy="225" r="50" fill="none" stroke="#1d5fbf" stroke-width="18" stroke-dasharray="13.09 13.09"/>
+  <circle cx="250" cy="225" r="46" fill="#1d5fbf"/>
+  <circle cx="250" cy="225" r="9" fill="#e8f0fc"/>
+  <!-- large driven gear -->
+  <circle cx="459" cy="225" r="150" fill="none" stroke="#17212e" stroke-width="18" stroke-dasharray="13.09 13.09" stroke-dashoffset="13.09"/>
+  <circle cx="459" cy="225" r="146" fill="#17212e"/>
+  <circle cx="459" cy="225" r="14" fill="#e8f0fc"/>
+  <g fill="none" stroke="#e8f0fc" stroke-width="5" opacity="0.35">
+    <circle cx="459" cy="225" r="95"/>
+  </g>
+  <g text-anchor="middle" fill="#17212e">
+    <text x="250" y="436" font-size="24" font-weight="700">Small gear (input)</text>
+    <text x="250" y="466" font-size="20" fill="#566273">faster, less torque</text>
+    <text x="520" y="436" font-size="24" font-weight="700">Large gear (output)</text>
+    <text x="520" y="466" font-size="20" fill="#566273">slower, more torque</text>
+  </g>
+</svg>

@@ -11,34 +11,27 @@ Portfolio site for Principles of Engineering (POE). Plain HTML and CSS: no build
 | --- | --- | --- |
 | `index.html` | Home / About Me | 1. Photo or avatar, intro, interests, strengths, link to case study |
 | `resume.html` + `resume.pdf` | Resume | 2. Readable on the page + printable PDF |
-| `projects.html` | Projects | 3. One card per POE project |
+| `projects.html` | Projects | 3. One card per POE project, plus independent projects |
 | `case-study.html` | Featured Case Study | Challenge, concepts, evidence, skills, impact |
 | `goals.html` | Goals | 4. Fields, careers, paths, one thing to add by May |
 | `styles.css` | Look of every page | One consistent look, one accent color |
 | `favicon.svg`, `images/` | Tab icon, pictures | Favicon; images uploaded to the site |
 
-## What you still need to fill in
+## What's left to do
 
-Everything highlighted in yellow on the site is a placeholder. In the code, each one looks like
-`<span class="todo">[...]</span>`. Replace the whole span with your real text. To find what's left:
+All placeholder text is filled in. Still worth doing before you submit:
 
-```bash
-grep -n 'class="todo"' *.html
-```
+- [ ] **Winch Lab and Gear Train cards** (`projects.html`) use diagrams, not photos. Swap in real photos if you have them (change the `src`, alt text and caption).
+- [ ] **Read every page once** and fix anything that isn't true for you.
+- [ ] **Resume PDF**: if you edit `resume.html`, re-create `resume.pdf` (see below).
+- [ ] **Peer test** in an incognito window, make one change from the feedback, and log it on the Portfolio v1 Worksheet.
 
-- [ ] **Home** (`index.html`): finish the 2–3 sentence intro; 3 interests; 3 strengths. Optional: swap the "AS" avatar for a photo.
-- [ ] **Resume** (`resume.html`): city/state, optional school email, summary, school and graduation year, the six POE skill lines, 2–3 projects, activities. No phone number or home address.
-- [ ] **Resume PDF**: after editing the resume, re-create `resume.pdf` (see below). The current PDF is a placeholder copy.
-- [ ] **Projects** (`projects.html`): one card for **every** POE project this semester. The capping press card is done; there are 2 blank cards (copy or delete to match). Each needs a title, one strong photo with a caption, 2–3 sentences, skills used, what you learned.
-- [ ] **Featured Case Study** (`case-study.html`): the capping press is written up. Still missing: your gear ratio, what the 318 N value is, an Onshape CAD screenshot, a sketch/decision matrix/graph, and one sentence on how it shaped your career ideas. Check the project title and the table labels are right.
-- [ ] **Goals** (`goals.html`): fields, careers, college or training paths, and one thing to add by May.
-- [ ] Spell out POE, IED (Introduction to Engineering Design), and CAD (computer-aided design) the first time you use each on a page.
-- [ ] Before submitting: peer test in an incognito window, make one change from the feedback, log it on the Portfolio v1 Worksheet.
+If you add new text later, spell out abbreviations the first time (POE, CAD, and so on), caption every image, and keep phone numbers and addresses off the site.
 
 ### Adding a photo
 
 1. Copy the image file into `images/` (use simple names like `truss-test.jpg`; no Google Drive links).
-2. In the HTML, replace the whole `<div class="placeholder"> ... </div>` block with:
+2. In the HTML, point the `<img>` at it and describe it:
    ```html
    <img src="images/truss-test.jpg" alt="What the photo shows">
    ```

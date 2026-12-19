@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Six-Bottle Capping Press | Featured Case Study | Akshaj Shandilya</title>
+  <title>Capping Assistance Tool | Featured Case Study | Akshaj Shandilya</title>
   <meta name="description" content="Featured Case Study: a motor-driven press that caps six bottles in one stroke, built in Principles of Engineering (POE) using guidelines from Clorox's engineers.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -27,9 +27,8 @@
 
     <section class="page-head">
       <div class="wrap">
-        <p class="eyebrow">Featured Case Study</p>
-        <!-- The title is a plain description. Change it here and on projects.html if your team used a different name. -->
-        <h1>Six-Bottle Capping Press</h1>
+        <p class="eyebrow">Featured Case Study · Clorox Engineering Challenge</p>
+        <h1>Capping Assistance Tool</h1>
         <p class="lede">A motor-driven press that pushes the caps onto six bottles in one stroke, designed with guidelines from Clorox's engineers so nobody has to force every cap on by hand.</p>
         <p><a href="projects.html">← All projects</a></p>
       </div>
@@ -41,22 +40,22 @@
         <div class="case-intro">
           <figure class="media tall">
             <img src="images/press-drive.jpg" alt="Close-up of the press: green gears on white printed mounts, a VEX motor, and brown vertical posts above a base with round cups" width="720" height="1280" style="object-position:center 35%">
-            <figcaption>The assembled press. A VEX motor and gear train sit on the 3D-printed top plate, above the six-cup base.</figcaption>
+            <figcaption>The assembled capping tool. A VEX motor and gear train sit on the 3D-printed top plate, above the six-cup base.</figcaption>
           </figure>
 
           <div class="panel">
             <h2>At a glance</h2>
             <dl class="facts">
               <dt>Course</dt>
-              <dd>Principles of Engineering (POE)</dd>
+              <dd>Principles of Engineering (POE), Fall 2026</dd>
               <dt>Team</dt>
               <dd>Four students</dd>
               <dt>My role</dt>
-              <dd>Design, testing, and the motor control code</dd>
+              <dd>Design, testing, and the motor control code in VEXcode Python</dd>
               <dt>Tools</dt>
               <dd>Onshape computer-aided design (CAD), 3D printing, VEX gears and motor</dd>
               <dt>Key numbers</dt>
-              <dd>106 newtons (N) of peak force per cap; 636 N to press six at once</dd>
+              <dd>106 newtons (N) of peak force per cap; 636 N to press six at once; about 167 strokes instead of 1,000 presses per 1,000 caps</dd>
               <dt>Status</dt>
               <dd>Prototype assembled and calculations done. Physical testing is the next step.</dd>
             </dl>
@@ -80,7 +79,7 @@
             </ul>
 
             <h4>My role</h4>
-            <p>We were a team of four, and all of us worked on the design. My three teammates focused on the build. I owned testing and wrote the motor control code: one button starts the press and reverses it, and the code has to stop the press safely at the end of its travel.</p>
+            <p>We were a team of four, and all of us worked on the design. My three teammates focused on the build. I owned testing and wrote the motor control code in VEXcode Python: one button starts the press and reverses it, and the code has to stop the press safely at the end of its travel.</p>
           </section>
 
           <!-- 2 -->
@@ -89,7 +88,7 @@
             <ul>
               <li><strong>Trading distance for force.</strong> Work is force multiplied by distance. Pressing one cap takes only about 0.48 joules (J) of energy, but it needs 106 N of peak force. Small energy with high force meant the job was about trading distance for force, which pointed us to gears and a motor.</li>
               <li><strong>Rack and pinion.</strong> A rack is a straight bar with gear teeth. When a round gear turns against it, the rotation becomes straight-line motion, which is what pushes the caps down. We started with lead screws (threaded rods) and switched to racks because racks were easier to print, assemble and drive with standard VEX gears.</li>
-              <li><strong>Gear ratio and torque.</strong> <span class="todo">[Add your gear ratio and what it does to the motor's torque, e.g. "Our 12-tooth gear drives a 60-tooth gear, a 5:1 ratio that multiplies torque by 5."]</span></li>
+              <li><strong>Gear ratio and torque.</strong> Gears let a motor trade speed for torque, the turning force that drives the racks. Every gain in torque costs speed, so the ratio has to be picked for what the job needs. Here the job needs force far more than speed.</li>
               <li><strong>Forces in materials and structures.</strong> Pressing six caps at once means six times the force. Running 636 N through printed racks and gears risks tooth slippage and post flex, so those are the first parts we would test and reinforce.</li>
             </ul>
           </section>
@@ -101,9 +100,8 @@
             <h4>How we chose the design</h4>
             <p>We scored three concepts in a weighted decision matrix and chose the gang press, a press that pushes several caps in one stroke, for its throughput and low operator effort. We designed all of the printed parts in Onshape.</p>
 
-            <!-- To fill a placeholder: put the image in images/ and replace the whole
-                 <div class="placeholder"> … </div> with <img src="images/your-file.jpg" alt="What it shows">.
-                 Delete a whole <figure> if you don't have that image. -->
+            <!-- To add another image: copy a whole <figure class="media tall"> … </figure> block,
+                 put the file in images/, and change the src, alt text and caption. -->
             <div class="evidence">
               <figure class="media tall">
                 <img src="images/press-base.jpg" alt="Round printed base in yellow and cream with six cylindrical cups and tall brown posts standing in it" width="720" height="1280" style="object-position:center 60%">
@@ -114,12 +112,8 @@
                 <figcaption>The failed top plate. One lobe failed mid-print, leaving strings around a cap hole.</figcaption>
               </figure>
               <figure class="media tall">
-                <div class="placeholder" role="img" aria-label="Image placeholder"><span>Onshape CAD screenshot</span></div>
-                <figcaption><span class="todo">[Caption for your CAD model]</span></figcaption>
-              </figure>
-              <figure class="media tall">
-                <div class="placeholder" role="img" aria-label="Image placeholder"><span>Sketch, decision matrix, or graph</span></div>
-                <figcaption><span class="todo">[Caption: what it shows]</span></figcaption>
+                <img src="images/presses-chart.svg" alt="Bar chart: 1,000 presses by hand compared with about 167 strokes using the tool" width="600" height="800">
+                <figcaption>Presses needed to cap 1,000 bottles: 1,000 by hand, or about 167 strokes at six caps per stroke.</figcaption>
               </figure>
             </div>
 
@@ -135,10 +129,10 @@
                 </thead>
                 <tbody>
                   <tr><td>Peak force to press one cap</td><td>106 N</td></tr>
+                  <tr><td>Energy to press one cap</td><td>0.48 J</td></tr>
                   <tr><td>Force to press six caps at once (6 × 106 N)</td><td>636 N</td></tr>
-                  <!-- TODO: say what the 318 N value is -->
-                  <tr><td><span class="todo">[What this force is, e.g. the load on each rack]</span></td><td>318 N</td></tr>
                   <tr><td>Energy to press six caps (6 × 0.48 J)</td><td>2.9 J</td></tr>
+                  <tr><td>Strokes to cap 1,000 bottles (1,000 ÷ 6)</td><td>About 167, down from 1,000 by hand</td></tr>
                 </tbody>
               </table>
             </div>
@@ -177,7 +171,7 @@
               <li>Onshape CAD</li>
               <li>3D printing</li>
               <li>VEX gears and motor</li>
-              <li>Motor control code</li>
+              <li>VEXcode Python</li>
               <li>Force and energy calculations</li>
               <li>Weighted decision matrix</li>
               <li>Teamwork</li>
@@ -193,7 +187,7 @@
 
             <h4>How it shaped my view</h4>
             <p>The biggest lesson was to define the problem in numbers before designing. Working out that a cap needs only 0.48 J but 106 N of peak force showed the job was about trading distance for force, which pointed us to gears and a motor. Writing the control code taught me that even a simple start-and-reverse button has to handle real-world details, like stopping the press safely at the end of its travel.</p>
-            <p><span class="todo">[Add one sentence: did this project change what kind of engineering or career you're interested in?]</span></p>
+            <p>This project is a big part of why I'm curious about mechanical and robotics engineering, where mechanics, electronics, and code come together.</p>
           </section>
 
         </div>

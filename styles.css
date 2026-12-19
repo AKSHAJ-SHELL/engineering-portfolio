@@ -181,6 +181,7 @@ figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.5rem; line-h
 }
 
 .media img { height: auto; }
+.card .media img { aspect-ratio: 4 / 3; }
 
 /* Portrait (phone) photos */
 .media.tall img, .media.tall .placeholder { aspect-ratio: 3 / 4; }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Akshaj Shandilya</title>
-  <meta name="description" content="Every Principles of Engineering (POE) project Akshaj Shandilya completed this semester.">
+  <meta name="description" content="Every Principles of Engineering (POE) project Akshaj Shandilya completed this semester, plus two independent projects.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -29,41 +29,40 @@
       <div class="wrap">
         <p class="eyebrow">03 · Projects</p>
         <h1>Projects</h1>
-        <p class="lede">Every project from this semester of Principles of Engineering (POE). One of them is told in full as my Featured Case Study.</p>
+        <p class="lede">Every project from this semester of Principles of Engineering (POE), plus two I built on my own. One is told in full as my Featured Case Study.</p>
       </div>
     </section>
 
+    <!--
+      HOW TO EDIT CARDS
+      Add a project: copy a whole <article class="card"> … </article> block and paste it after the last card in a section.
+      Swap a picture: put the file in the images/ folder and change the src="images/…" on the <img>.
+      Update the alt text and the <figcaption> to match.
+    -->
+
+    <!-- ============ POE PROJECTS ============ -->
     <section class="section">
       <div class="wrap">
+        <h2>Principles of Engineering projects</h2>
+        <p class="section-intro">Class projects from this semester.</p>
+
         <div class="grid">
 
-          <!--
-            PROJECT CARD TEMPLATE
-            You need one card for EVERY POE project this semester.
-            To add one: copy a whole <article class="card"> … </article> block and paste it
-            after the last card. To remove one: delete the whole block.
-
-            To add the photo: put the file in the images/ folder, then replace the
-            <div class="placeholder"> … </div> block with:
-              <img src="images/your-file.jpg" alt="What the photo shows">
-            Keep the <figcaption> and write a real caption.
-          -->
-
-          <!-- Project 1: the featured one. Keep it matching case-study.html. -->
+          <!-- Featured: keep it matching case-study.html -->
           <article class="card featured">
             <figure class="media">
-              <img src="images/press-drive.jpg" alt="Close-up of the press: green gears on white printed mounts and a VEX motor on the top plate" width="720" height="1280" style="aspect-ratio:4/3;object-position:center 32%">
-              <figcaption>The motor and gear train on the 3D-printed top plate of the press.</figcaption>
+              <img src="images/press-drive.jpg" alt="Close-up of the capping tool: green gears on white printed mounts and a VEX motor on the top plate" width="720" height="1280" style="object-position:center 32%">
+              <figcaption>The motor and gear train on the 3D-printed top plate of the capping tool.</figcaption>
             </figure>
             <div class="card-body">
               <span class="badge">Featured Case Study</span>
-              <h3>Six-Bottle Capping Press</h3>
-              <p>Hand capping 1,000 bottles at 106 newtons (N) each is not sustainable for a worker, so our team of four designed a press that caps six bottles in one stroke. A motor drives 3D-printed racks through VEX gears. The prototype is assembled, and physical testing is the next step.</p>
+              <h3>Capping Assistance Tool</h3>
+              <p>For the Clorox Engineering Challenge, our team of four designed a motor-driven press that seats six bottle caps in one stroke, because hand capping 1,000 bottles at 106 newtons (N) each is not sustainable for a worker. A motor drives 3D-printed racks through VEX gears. The prototype is assembled, and physical testing is the next step.</p>
               <h4>Skills used</h4>
               <ul class="chips">
                 <li>Onshape CAD</li>
                 <li>3D printing</li>
-                <li>Motor control code</li>
+                <li>VEXcode Python</li>
                 <li>Force calculations</li>
               </ul>
               <h4>What I learned</h4>
@@ -72,49 +71,95 @@
             </div>
           </article>
 
-          <!-- TODO: Project 2 -->
+          <!-- Winch Lab. To use a real photo, change src to your file and rewrite the caption. -->
           <article class="card">
             <figure class="media">
-              <div class="placeholder" role="img" aria-label="Photo placeholder">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg>
-                <span>Add one strong photo</span>
-              </div>
-              <figcaption><span class="todo">[Caption: what the photo shows]</span></figcaption>
+              <img src="images/winch-diagram.svg" alt="Diagram of a winch: a drum winds a cable to lift a load, with input energy and output work labeled" width="800" height="500" style="object-fit:contain;background:#e8f0fc">
+              <figcaption>Diagram of a winch: a drum winds a cable to lift a load.</figcaption>
             </figure>
             <div class="card-body">
-              <h3><span class="todo">[Project 2 title]</span></h3>
-              <p><span class="todo">[2–3 sentences: the problem, what your team built, and how it turned out.]</span></p>
+              <h3>Winch Lab</h3>
+              <p>We built a winch to lift a load and compared input energy to output work to find its efficiency. Stability, axle alignment, and friction had a big effect on performance.</p>
               <h4>Skills used</h4>
               <ul class="chips">
-                <li><span class="todo">[Skill]</span></li>
-                <li><span class="todo">[Skill]</span></li>
-                <li><span class="todo">[Skill]</span></li>
+                <li>Mechanical design</li>
+                <li>Testing</li>
+                <li>Efficiency calculations</li>
               </ul>
               <h4>What I learned</h4>
-              <p><span class="todo">[1–2 sentences: the main concept or skill you took away.]</span></p>
+              <p>Real machines always lose energy to friction and misalignment, so small build details change efficiency a lot.</p>
             </div>
           </article>
 
-          <!-- TODO: Project 3 -->
+          <!-- Gear Train Project. To use a real photo, change src to your file and rewrite the caption. -->
           <article class="card">
             <figure class="media">
-              <div class="placeholder" role="img" aria-label="Photo placeholder">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg>
-                <span>Add one strong photo</span>
-              </div>
-              <figcaption><span class="todo">[Caption: what the photo shows]</span></figcaption>
+              <img src="images/gear-train-diagram.svg" alt="Diagram of a small input gear meshing with a large output gear" width="800" height="500" style="object-fit:contain;background:#e8f0fc">
+              <figcaption>Diagram of a gear train: a small gear driving a larger gear trades speed for torque.</figcaption>
             </figure>
             <div class="card-body">
-              <h3><span class="todo">[Project 3 title]</span></h3>
-              <p><span class="todo">[2–3 sentences: the problem, what your team built, and how it turned out.]</span></p>
+              <h3>Gear Train Project</h3>
+              <p>We designed gear trains to trade speed for torque and calculated gear ratios for different outputs.</p>
               <h4>Skills used</h4>
               <ul class="chips">
-                <li><span class="todo">[Skill]</span></li>
-                <li><span class="todo">[Skill]</span></li>
-                <li><span class="todo">[Skill]</span></li>
+                <li>Gear ratios</li>
+                <li>Torque</li>
+                <li>Design</li>
               </ul>
               <h4>What I learned</h4>
-              <p><span class="todo">[1–2 sentences: the main concept or skill you took away.]</span></p>
+              <p>Every gain in torque costs speed, so you pick the ratio based on what the job needs.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INDEPENDENT PROJECTS ============ -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Independent projects</h2>
+        <p class="section-intro">Projects I built on my own, outside of class.</p>
+
+        <div class="grid">
+
+          <article class="card">
+            <figure class="media">
+              <img src="images/mcp9808-board.jpg" alt="3D render of a small green circuit board with a sensor chip, resistors, a capacitor, test points, and a four-pin header" width="1200" height="901">
+              <figcaption>My MCP9808 breakout board design, rendered in KiCad.</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>MCP9808 Temperature Sensor Breakout Board</h3>
+              <p>I designed a small breakout board for the MCP9808, a digital temperature sensor that talks to a microcontroller over I²C, a two-wire communication standard. I drew the schematic and laid out the printed circuit board (PCB) in KiCad so the sensor could plug into a breadboard or microcontroller.</p>
+              <h4>Skills used</h4>
+              <ul class="chips">
+                <li>KiCad</li>
+                <li>PCB design</li>
+                <li>I²C electronics</li>
+              </ul>
+              <h4>What I learned</h4>
+              <p>A schematic can pass every automated check and still not work. Decoupling capacitors have to be placed in parallel with the chip's power pins, and small details like that decide whether a board works.</p>
+              <p class="card-link"><a href="https://github.com/AKSHAJ-SHELL/mcp9808-breakout">View the design on GitHub →</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="media">
+              <img src="images/mnist-digit.png" alt="A blocky white handwritten number 7 on a black background" width="600" height="596" style="object-fit:contain;background:#000;image-rendering:pixelated">
+              <figcaption>A handwritten 7 from the MNIST dataset, the kind of digit the network learns to recognize.</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Handwritten Digit Recognizer (from scratch)</h3>
+              <p>I built a small neural network in Python that recognizes handwritten digits from the MNIST dataset. Instead of using a machine learning library, I wrote my own matrix operations and automatic differentiation, trained a small multilayer perceptron, and made a window where you can draw a digit and see the prediction.</p>
+              <h4>Skills used</h4>
+              <ul class="chips">
+                <li>Python</li>
+                <li>NumPy</li>
+                <li>Neural networks</li>
+              </ul>
+              <h4>What I learned</h4>
+              <p>How a neural network actually learns, computing gradients by backpropagation and updating weights step by step, by building every piece myself instead of calling a library.</p>
+              <p class="card-link"><a href="https://github.com/AKSHAJ-SHELL/drawing_lib">View the code on GitHub →</a></p>
             </div>
           </article>
 
