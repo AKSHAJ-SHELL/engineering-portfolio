@@ -180,6 +180,25 @@ figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.5rem; line-h
   stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
 }
 
+.media img { height: auto; }
+
+/* Portrait (phone) photos */
+.media.tall img, .media.tall .placeholder { aspect-ratio: 3 / 4; }
+
+/* Case study intro: photo beside a facts panel */
+.case-intro {
+  display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: clamp(1.2rem, 4vw, 2.5rem); align-items: start; margin-bottom: 1.6rem;
+}
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 0.55rem 1.25rem; margin: 0; }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; }
+@media (max-width: 640px) {
+  .case-intro { grid-template-columns: 1fr; }
+  .facts { grid-template-columns: 1fr; gap: 0; }
+  .facts dd { margin-bottom: 0.65rem; }
+}
+
 /* ---------- Project cards ---------- */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.4rem; }
 .card {

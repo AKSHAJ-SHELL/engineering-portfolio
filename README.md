@@ -29,8 +29,8 @@ grep -n 'class="todo"' *.html
 - [ ] **Home** (`index.html`): finish the 2–3 sentence intro; 3 interests; 3 strengths. Optional: swap the "AS" avatar for a photo.
 - [ ] **Resume** (`resume.html`): city/state, optional school email, summary, school and graduation year, the six POE skill lines, 2–3 projects, activities. No phone number or home address.
 - [ ] **Resume PDF**: after editing the resume, re-create `resume.pdf` (see below). The current PDF is a placeholder copy.
-- [ ] **Projects** (`projects.html`): one card for **every** POE project this semester (there are 3 blank cards; copy or delete to match). Each needs a title, one strong photo with a caption, 2–3 sentences, skills used, what you learned.
-- [ ] **Featured Case Study** (`case-study.html`): pick one project and fill in all five sections, with your real photos, a graph, and your actual numbers.
+- [ ] **Projects** (`projects.html`): one card for **every** POE project this semester. The capping press card is done; there are 2 blank cards (copy or delete to match). Each needs a title, one strong photo with a caption, 2–3 sentences, skills used, what you learned.
+- [ ] **Featured Case Study** (`case-study.html`): the capping press is written up. Still missing: your gear ratio, what the 318 N value is, an Onshape CAD screenshot, a sketch/decision matrix/graph, and one sentence on how it shaped your career ideas. Check the project title and the table labels are right.
 - [ ] **Goals** (`goals.html`): fields, careers, college or training paths, and one thing to add by May.
 - [ ] Spell out POE, IED (Introduction to Engineering Design), and CAD (computer-aided design) the first time you use each on a page.
 - [ ] Before submitting: peer test in an incognito window, make one change from the feedback, log it on the Portfolio v1 Worksheet.
